@@ -1,0 +1,16 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+*.log
+db.sqlite3
+.env
+.venv
+*.egg-info
+.DS_Store
+media/
+staticfiles/
